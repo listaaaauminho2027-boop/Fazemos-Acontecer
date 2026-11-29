@@ -480,33 +480,28 @@
   "votingSteps": [
     {
       "number": 1,
-      "title": "[PLACEHOLDER: Título do Passo 1 — Acesso à Plataforma]",
-      "description": "[PLACEHOLDER: Colar aqui a instrução original do Passo 1.]"
+      "title": "Aceder à Plataforma",
+      "description": "Acede a EVOTUM.UMINHO.PT e seleciona \"Autenticação\" ou \"Autentique-se para votar\"."
     },
     {
       "number": 2,
-      "title": "[PLACEHOLDER: Título do Passo 2 — Autenticação]",
-      "description": "[PLACEHOLDER: Colar aqui a instrução original do Passo 2.]"
+      "title": "Autenticação",
+      "description": "Insere as tuas credenciais de acesso ao portal académico da Universidade do Minho para te registares na plataforma."
     },
     {
       "number": 3,
-      "title": "[PLACEHOLDER: Título do Passo 3 — Seleção da Eleição]",
-      "description": "[PLACEHOLDER: Colar aqui a instrução original do Passo 3.]"
+      "title": "Escolha da Eleição",
+      "description": "Seleciona \"Votar\" no processo de eleição dos órgãos de governo da AAUMinho."
     },
     {
       "number": 4,
-      "title": "[PLACEHOLDER: Título do Passo 4 — Escolha da Lista]",
-      "description": "[PLACEHOLDER: Colar aqui a instrução original do Passo 4.]"
+      "title": "Escolha da Lista",
+      "description": "Seleciona a eleição para a Direção da AAUMinho e de seguida escolhe a lista na qual queres votar."
     },
     {
       "number": 5,
-      "title": "[PLACEHOLDER: Título do Passo 5 — Verificação do Voto]",
-      "description": "[PLACEHOLDER: Colar aqui a instrução original do Passo 5.]"
-    },
-    {
-      "number": 6,
-      "title": "[PLACEHOLDER: Título do Passo 6 — Submissão e Confirmação]",
-      "description": "[PLACEHOLDER: Colar aqui a instrução original do Passo 6.]"
+      "title": "Verificação do Voto",
+      "description": "Confirma a tua seleção e efetua uma segunda autenticação recebendo um código por SMS, e-mail, ou chave móvel digital, mediante a tua escolha."
     }
   ]
 }
