@@ -46,27 +46,6 @@ export default function ComoVotarPage() {
         </div>
       </section>
 
-      <section className="py-12 lg:py-16 bg-[#081B46] border-b border-[#EAF2FF]/12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl bg-gradient-to-r from-[#0B2868] to-[#06112E] border border-[#EAF2FF]/18 p-7 sm:p-10 flex flex-col md:flex-row items-start md:items-center gap-6 shadow-xl">
-            <div className="w-14 h-14 rounded-2xl bg-white text-[#06112E] flex items-center justify-center shrink-0 shadow-md">
-              <Users className="w-7 h-7 text-[#155CEB]" />
-            </div>
-            <div className="space-y-2">
-              <span className="text-xs font-extrabold uppercase tracking-wider text-[#2478FF]">
-                A Tua Voz Faz a Diferença
-              </span>
-              <h2 className="text-xl sm:text-2xl font-extrabold text-white">
-                A participação de cada estudante constrói uma Academia mais forte
-              </h2>
-              <p className="text-sm sm:text-base text-[#EAF2FF]/85 leading-relaxed max-w-3xl">
-                Votar é o momento em que decides quem representa os estudantes da Universidade do Minho. O processo é totalmente eletrónico e demora apenas alguns minutos.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="py-16 lg:py-20 bg-mesh-dark">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
@@ -74,7 +53,7 @@ export default function ComoVotarPage() {
               Procedimento Oficial
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mt-1">
-              6 Passos para Votar
+              5 Passos para Votar
             </h2>
             <p className="text-[#EAF2FF]/75 text-sm sm:text-base mt-2 max-w-2xl">
               Segue a sequência abaixo para concluir o teu voto com sucesso.
