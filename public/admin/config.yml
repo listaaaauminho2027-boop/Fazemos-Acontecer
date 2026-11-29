@@ -2,6 +2,8 @@ backend:
   name: github
   repo: listaaaauminho2027-boop/Fazemos-Acontecer
   branch: main
+  base_url: https://lista-a-fazemos-acontecer.vercel.app
+  auth_endpoint: api/auth
 
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
