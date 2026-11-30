@@ -85,7 +85,8 @@ export default function HomePage() {
                 title={item.title}
                 description={item.description}
                 date={item.date}
-                imageUrl={item.imageUrl || undefined}
+                imageUrl={item.imageUrl}
+                linkUrl={item.linkUrl}
               />
             ))}
           </div>
