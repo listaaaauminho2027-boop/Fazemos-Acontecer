@@ -54,12 +54,6 @@ export default function CommunicationCard({
           </p>
         </div>
       </div>
-
-      <div className="px-6 pb-5 pt-3 border-t border-[#EAF2FF]/10">
-        <span className="text-xs font-bold text-[#EAF2FF]/55">
-          Comunicação Oficial • Lista A
-        </span>
-      </div>
     </article>
   );
 }
