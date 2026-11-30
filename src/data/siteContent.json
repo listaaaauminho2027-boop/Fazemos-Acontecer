@@ -261,16 +261,46 @@
       "imageUrl": "/images/equipa/Social/33. Diretora de Inclusão e Sustentabilidade - Maria Pereira.jpg"
     }
   ],
-  "manifesto": {
-    "intro": "[PLACEHOLDER: Texto introdutório sobre a visão e os compromissos da Lista A — Fazemos Acontecer. Substituir pelo texto original.]",
+ "manifesto": {
+    "intro": "A Lista A – Fazemos Acontecer candidata-se à Direção da AAUMinho para o mandato de 2027 com o compromisso de defender intransigentemente uma Universidade democrática, acessível e próxima de todos os estudantes. Assente numa Estratégia Global focada em Auscultar, Envolver, Inovar, Comunicar, Otimizar Recursos e Consolidar Processos, apresentamos as nossas principais propostas para a Academia e para os 8 Departamentos.",
     "categories": [
+      {
+        "id": "eixos-globais",
+        "title": "Eixos Estratégicos & Ensino Superior",
+        "proposals": [
+          {
+            "title": "Cidades Ativas e Ligadas à Academia",
+            "description": "Articulação regular com as Autarquias de Braga e Guimarães (incluindo Guimarães Capital Verde Europeia 2026), integração estudantil na Área Metropolitana do Minho, melhoria dos transportes intercampi e reforço da iluminação e policiamento nas zonas envolventes."
+          },
+          {
+            "title": "Universidade Democrática e Novo RJIES",
+            "description": "Maximizar a representação estudantil (até 25%) no Conselho Geral e nos novos Estatutos da UMinho, reforçar Comissões de Curso e Conselhos Pedagógicos, garantir a independência da Provedoria do Estudante e defender o Estatuto do Estudante do Ensino Superior."
+          },
+          {
+            "title": "Ensino Superior Acessível e Ação Social Forte",
+            "description": "Defesa da redução plurianual das propinas e abolição de taxas e emolumentos, aumento do valor e rapidez na atribuição de bolsas (ajustando o mínimo para 30 ECTS), conclusão das residências da Fábrica Confiança e Sta. Luzia, renovação das residências atuais e alargamento do complemento a estudantes duplamente deslocados."
+          },
+          {
+            "title": "Qualidade Pedagógica, Saúde Mental e Inclusão",
+            "description": "Rácio de 1 psicólogo por cada 500 estudantes nos SASUM e retoma do Cheque-Psicólogo, implementação plena da Estratégia de Prevenção do Assédio, licenças institucionais de IA generativa (ChatGPT Education), melhoria dos inquéritos SIGAQ-UM e apoio reforçado a estudantes internacionais e com necessidades específicas."
+          }
+        ]
+      },
       {
         "id": "acao-educativa",
         "title": "Ação Educativa e Associativismo",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Ação Educativa e Associativismo]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Delegados Mais Próximos & Inovação Pedagógica",
+            "description": "Criação do Dia do Delegado, continuidade das Assembleias de Delegados e Reuniões Setoriais, formação para representantes em Conselhos Pedagógicos e colaboração com o IDEA-UMinho na melhoria dos métodos de ensino."
+          },
+          {
+            "title": "Proximidade aos Estudantes de 2.º e 3.º Ciclo",
+            "description": "Sessões dedicadas de acolhimento ao 3.º Ciclo, revisão do Guia do Estudante de Doutoramento, reuniões trimestrais com representantes e parceria com o Colégio Doutoral para workshops de competências transversais e combate ao isolamento."
+          },
+          {
+            "title": "Fortalecimento dos Núcleos, Secções e Delegações",
+            "description": "Manutenção e reforço do PANSUM (apoio financeiro, logístico, legal e contabilístico), realização do FórUM Núcleos, Dia do Associativismo e planos de formação para dirigentes associativos."
           }
         ]
       },
@@ -279,8 +309,16 @@
         "title": "Administração",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Administração]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Afirmação e Evolução da Marca e App Recurso",
+            "description": "Alargamento mensal da rede de parceiros, centralização de serviços, eventos e comprovativo de sócio na App Recurso e plano estratégico de benefícios reais para os Sócios AAUMinho."
+          },
+          {
+            "title": "Otimização dos Transportes e Serviços nos Campi",
+            "description": "Melhoria da fiabilidade e horários da linha Braga–Guimarães com comunicação direta aos motoristas, diversificação da oferta nos Espaços Recurso, Casa do Estudante, Bares Académicos e reforço da rede de micro-ondas."
+          },
+          {
+            "title": "Gestão Interna, Património e Recursos Humanos",
+            "description": "Centralização da informação interna numa plataforma única, Plano de Sustentabilidade Interna, recrutamento contínuo de colaboradores com formação dedicada e celebração do Dia do Colaborador e do Funcionário."
           }
         ]
       },
@@ -289,8 +327,12 @@
         "title": "Comunicação",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Comunicação]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Comunicação Digital, Acessível e AAUM TV",
+            "description": "Desenvolvimento de uma WebApp centralizadora, modernização multiplataforma da AAUM TV com podcasts, entrevistas e vídeos curtos, rede de embaixadores nos campi e conteúdos bilingues com legendagem acessível."
+          },
+          {
+            "title": "Valorização das Marcas AAUMinho e Imprensa",
+            "description": "Estratégias próprias para potenciar as marcas Recurso, START POINT, Enterro da Gata e Desporto AAUMinho, aliadas a uma relação estruturada com os órgãos de comunicação social locais e regionais."
           }
         ]
       },
@@ -299,8 +341,12 @@
         "title": "Cultural e Tradições Académicas",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Cultural e Tradições Académicas]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Cultura nos Campi e Apoio aos Grupos Culturais",
+            "description": "Dinamização da agenda Cultivar, atribuição de Bolsas de Criação artística, realização do Sarau Cultural, maior visibilidade e cumprimento dos apoios do PGCUM aos Grupos Culturais da UMinho."
+          },
+          {
+            "title": "Tradições Académicas e Ligação às Cidades",
+            "description": "Consagração permanente da pausa letiva do Enterro da Gata no RAUM, preservação das Serestas, Serenatas, Cortejo Académico, Latada e Récita do 1.º de Dezembro, revitalização de 'O Tricórnio Vai' e realização do Cortejo dos Pequeninos."
           }
         ]
       },
@@ -309,8 +355,12 @@
         "title": "Desenvolvimento de Carreiras",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Desenvolvimento de Carreiras]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Crescimento da Marca e Plataforma START POINT",
+            "description": "Criação de uma plataforma web interativa com networking e gamificação, expansão da START POINT Summit e da START POINT Tour com visitas práticas a empresas e maior divulgação do GIP."
+          },
+          {
+            "title": "Formação Complementar e Cultura Empreendedora",
+            "description": "Diversificação da START POINT Academy com rede de mentoria de alumni, iniciativas inclusivas, reforço do LIFTOFF nas Unidades Curriculares e ligação direta ao ecossistema Startup Point."
           }
         ]
       },
@@ -319,8 +369,12 @@
         "title": "Desportivo",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Desportivo]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Apoio aos Atletas, Treinos e Infraestruturas",
+            "description": "Acompanhamento contínuo em provas FADU, eFADU e EUSA (transporte, alojamento e alimentação), treinos quinzenais nas modalidades coletivas, valorização na Gala do Desporto e pressão para reabilitar os espaços desportivos da UMinho."
+          },
+          {
+            "title": "Desporto Informal, eSports e Grandes Competições",
+            "description": "Retoma do Troféu do Reitor, eventos como Gata na Praia, Caloiro de Molho, Semana Europeia do Desporto e desporto adaptado, promoção de equipas de eSports e candidatura às Fases Finais dos CNU de 2028."
           }
         ]
       },
@@ -329,8 +383,12 @@
         "title": "Recreativo",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Recreativo]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Grandes Eventos e Atividades nos Dias Comuns",
+            "description": "Elevação da Receção ao Caloiro, Semana da Euforia e Monumentais Festas do Enterro da Gata (com reflexão para um modelo mais sustentável), complementadas por iniciativas espontâneas ao longo de todo o ano e palco para talentos da Academia."
+          },
+          {
+            "title": "Inclusão, Segurança e Sustentabilidade Recreativa",
+            "description": "Alternância entre Braga e Guimarães, transportes gratuitos de ida e volta, bilhetes gratuitos para caloiros carenciados, tetos máximos de preços, copos reutilizáveis, certificação Sê-lo Verde e sensibilização contra o assédio."
           }
         ]
       },
@@ -339,8 +397,12 @@
         "title": "Social",
         "proposals": [
           {
-            "title": "[PLACEHOLDER: Título da Proposta 1 — Social]",
-            "description": "[PLACEHOLDER: Colar aqui o texto integral da proposta original.]"
+            "title": "Inclusão, Bem-Estar e Consciencialização Cívica",
+            "description": "Acolhimento aos novos estudantes, articulação com Comissões de Residentes e Gabinete de Inclusão, campanhas UMporTodXs, rastreios na Gata na Saúde, dádivas de sangue e levantamento de discriminações nos campi."
+          },
+          {
+            "title": "Sustentabilidade e Voluntariado (VoluntariUM)",
+            "description": "Programa Academia Sustentável, Feira de 2.ª Mão, otimização de resíduos, realização da Feira de Voluntariado e expansão dos projetos VoluntariUM, UMFuturo, UMNovo Lar, UMSumário e UMRecomeço."
           }
         ]
       }
