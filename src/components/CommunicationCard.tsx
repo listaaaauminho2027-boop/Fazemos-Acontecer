@@ -54,6 +54,15 @@ export default function CommunicationCard({
           </p>
         </div>
       </div>
+      <div className="flex flex-col sm:flex-row gap-4 pt-1">
+              <Link
+                href="/equipa"
+                className="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-[#EAF2FF] text-[#06112E] font-extrabold px-7 py-4 rounded-xl transition-all shadow-lg shadow-black/30 hover:-translate-y-0.5 text-base"
+              >
+                <Users className="w-5 h-5 text-[#155CEB]" />
+                <span>Ler a notícia completa</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
     </article>
   );
 }
