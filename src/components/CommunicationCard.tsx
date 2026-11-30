@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Calendar, ArrowRight, ChevronUp } from 'lucide-react';
 
 interface CommunicationCardProps {
+  index?: number;
   title: string;
   description: string;
   date: string;
@@ -12,6 +13,7 @@ interface CommunicationCardProps {
 }
 
 export default function CommunicationCard({
+  index,
   title,
   description,
   date,
@@ -34,9 +36,17 @@ export default function CommunicationCard({
         )}
 
         <div className="p-6 sm:p-7 space-y-3">
-          <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#2478FF]">
-            <Calendar className="w-3.5 h-3.5" />
-            <span>{date}</span>
+          <div className="flex items-center justify-between gap-2">
+            <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#2478FF]">
+              <Calendar className="w-3.5 h-3.5" />
+              <span>{date}</span>
+            </div>
+
+            {index && (
+              <span className="text-xs font-extrabold text-[#EAF2FF]/40">
+                #{index}
+              </span>
+            )}
           </div>
 
           <h3 className="text-xl font-extrabold text-white leading-snug">
