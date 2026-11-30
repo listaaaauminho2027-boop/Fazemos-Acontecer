@@ -32,6 +32,7 @@ collections:
                   - { name: "description", label: "Descrição", widget: "text" }
                   - { name: "date", label: "Data", widget: "string" }
                   - { name: "imageUrl", label: "Imagem (Opcional)", widget: "image", required: false }
+                  - { name: "linkUrl", label: "Link da Notícia (URL)", widget: "string", required: false }
 
           - name: "team"
             label: "2. Equipa (35 Dirigentes)"
@@ -108,15 +109,3 @@ collections:
               - { name: "number", label: "Número do Passo", widget: "number" }
               - { name: "title", label: "Título do Passo", widget: "string" }
               - { name: "description", label: "Instrução", widget: "text" }
-
-          - name: "news"
-                label: "Notícias e Comunicados"
-                widget: "list"
-                fields:
-                  - { name: "title", label: "Título", widget: "string" }
-                  - { name: "description", label: "Descrição", widget: "text" }
-                  - { name: "date", label: "Data", widget: "string" }
-                  - { name: "imageUrl", label: "Imagem (Opcional)", widget: "image", required: false }
-                  - { name: "linkUrl", label: "Link da Notícia (URL)", widget: "string", required: false }
-
-        
