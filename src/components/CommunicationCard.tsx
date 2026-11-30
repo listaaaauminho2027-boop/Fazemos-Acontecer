@@ -1,69 +1,89 @@
-import { Calendar, Image as ImageIcon } from 'lucide-react';
+'use client';
 
-export interface CommunicationCardProps {
-  index: number;
-  title?: string;
-  description?: string;
-  date?: string;
+import { useState } from 'react';
+import { Calendar, ArrowRight, ChevronUp } from 'lucide-react';
+
+interface CommunicationCardProps {
+  title: string;
+  description: string;
+  date: string;
   imageUrl?: string;
+  linkUrl?: string;
 }
 
 export default function CommunicationCard({
-  index,
-  title = `[PLACEHOLDER: Título da Notícia ou Comunicado #${index}]`,
-  description = '[PLACEHOLDER: Resumo breve da mensagem, novidade ou anúncio oficial da candidatura Lista A.]',
-  date = '[DD/MM/2026]',
+  title,
+  description,
+  date,
   imageUrl,
+  linkUrl,
 }: CommunicationCardProps) {
-  return (
-    <article className="card-immersive rounded-2xl overflow-hidden transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
-      <div>
-        {/* Área de Imagem */}
-        <div className="aspect-[16/10] bg-gradient-to-br from-[#0B2868] to-[#06112E] relative overflow-hidden flex flex-col items-center justify-center p-6 text-center border-b border-[#EAF2FF]/12">
-          {imageUrl ? (
-            <img
-              src={imageUrl}
-              alt={title}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-            />
-          ) : (
-            <>
-              <div className="w-12 h-12 rounded-xl bg-[#155CEB]/25 border border-[#2478FF]/40 text-white flex items-center justify-center mb-2 shadow-sm">
-                <ImageIcon className="w-6 h-6 text-[#EAF2FF]" />
-              </div>
-              <span className="text-xs font-extrabold text-[#EAF2FF]/85 uppercase tracking-wider">
-                [PLACEHOLDER: Imagem #{index}]
-              </span>
-            </>
-          )}
-        </div>
+  const [expanded, setExpanded] = useState(false);
 
-        {/* Conteúdo do Cartão */}
-        <div className="p-6 space-y-3">
-          <div className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#EAF2FF] bg-[#155CEB]/25 border border-[#2478FF]/35 px-3 py-1 rounded-full">
-            <Calendar className="w-3.5 h-3.5 text-[#2478FF]" />
+  return (
+    <article className="card-immersive rounded-3xl overflow-hidden flex flex-col justify-between group hover:-translate-y-1.5 transition-all">
+      <div>
+        {imageUrl && (
+          <div className="relative w-full aspect-video bg-[#081B46] overflow-hidden">
+            <img
+              src={encodeURI(imageUrl)}
+              alt={title}
+              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </div>
+        )}
+
+        <div className="p-6 sm:p-7 space-y-3">
+          <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#2478FF]">
+            <Calendar className="w-3.5 h-3.5" />
             <span>{date}</span>
           </div>
 
-          <h3 className="text-xl font-extrabold text-white leading-snug group-hover:text-[#EAF2FF] transition-colors">
+          <h3 className="text-xl font-extrabold text-white leading-snug">
             {title}
           </h3>
 
-          <p className="text-sm text-[#EAF2FF]/80 leading-relaxed">
+          <p
+            className={`text-sm sm:text-base text-[#EAF2FF]/80 leading-relaxed whitespace-pre-line ${
+              expanded ? '' : 'line-clamp-3'
+            }`}
+          >
             {description}
           </p>
         </div>
       </div>
-      <div className="flex flex-col sm:flex-row gap-4 pt-1">
-              <Link
-                href="/equipa"
-                className="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-[#EAF2FF] text-[#06112E] font-extrabold px-7 py-4 rounded-xl transition-all shadow-lg shadow-black/30 hover:-translate-y-0.5 text-base"
-              >
-                <Users className="w-5 h-5 text-[#155CEB]" />
-                <span>Ler a notícia completa</span>
+
+      <div className="px-6 sm:px-7 pb-6 pt-2">
+        {linkUrl ? (
+          <a
+            href={linkUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-[#EAF2FF] text-[#06112E] font-extrabold px-5 py-3 rounded-xl transition-all shadow-lg shadow-black/25 hover:-translate-y-0.5 text-sm"
+          >
+            <span>Ler notícia completa</span>
+            <ArrowRight className="w-4 h-4" />
+          </a>
+        ) : (
+          <button
+            type="button"
+            onClick={() => setExpanded(!expanded)}
+            className="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-[#EAF2FF] text-[#06112E] font-extrabold px-5 py-3 rounded-xl transition-all shadow-lg shadow-black/25 hover:-translate-y-0.5 text-sm cursor-pointer"
+          >
+            {expanded ? (
+              <>
+                <span>Mostrar menos</span>
+                <ChevronUp className="w-4 h-4" />
+              </>
+            ) : (
+              <>
+                <span>Ler notícia completa</span>
                 <ArrowRight className="w-4 h-4" />
-              </Link>
-       </div> 
+              </>
+            )}
+          </button>
+        )}
+      </div>
     </article>
   );
 }
