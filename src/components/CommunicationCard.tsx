@@ -63,6 +63,7 @@ export default function CommunicationCard({
                 <span>Ler a notícia completa</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
+       </div> 
     </article>
   );
 }
